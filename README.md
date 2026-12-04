@@ -2,6 +2,10 @@
 
 App de macOS que formatea memorias USB (NTFS, exFAT, FAT32) y las prepara para emuladores en Xbox Dev Mode. Interfaz en español e inglés.
 
+## Descargar
+
+El instalador está en [Releases](https://github.com/juank115/nftsmacfor-xbox/releases): abre el DMG y arrastra NfsT a Aplicaciones.
+
 ## Funciones
 
 - **Preparar Xbox:** formatea, crea carpetas, ordena juegos por sistema, añade RetroArch 1.19.1, verifica con SHA-256, limpia y expulsa.
@@ -35,3 +39,7 @@ La app no está notarizada: la primera vez hay que permitirla en Ajustes del Sis
 - RetroArch se descarga del servidor oficial de libretro; no se incluye en este repositorio.
 
 Usa solo juegos y BIOS de tu propiedad. Proyecto no afiliado a Microsoft, Apple ni libretro.
+
+## Licencia
+
+El código de NfsT tiene licencia [MIT](LICENSE). `mkntfs` es un programa aparte con licencia GPLv2.
